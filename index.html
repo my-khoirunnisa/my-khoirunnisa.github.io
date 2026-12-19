@@ -2,1033 +2,941 @@
 <html lang="en">
 
 <head>
-    <!-- Required meta tags -->
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Khoirunnisa' | Mobile Software Engineer (Flutter, Kotlin, React Native)</title>
 
-    <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
-        rel="stylesheet" />
-
-    <!-- Bootstrap 5 CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
-
-    <!-- Custom CSS (High Readability & Natural Components) -->
-    <link rel="stylesheet" href="style.css?v=readable2">
-
-    <title>Khoirunnisa | Mobile Developer (Flutter, Kotlin, React Native)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=revamp3">
 </head>
 
 <body>
 
-    <!-- Glass Navbar -->
-    <nav class="navbar navbar-expand-lg navbar-dark sticky-top py-3" id="mainNavbar">
-        <div class="container">
-            <a class="navbar-brand d-flex align-items-center gap-2" href="#home">
-                Khoirunnisa<span class="different">.</span>
-            </a>
-            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto align-items-lg-center">
-                    <li class="nav-item">
-                        <a class="nav-link active" href="#home">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#specialization">Specializations</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#experience">Experience</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#skills">Skills</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#portofolio">Portfolio</a>
-                    </li>
-                    <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
-                        <a href="mailto:work.khoirunnisa@gmail.com?Subject=Mobile%20Developer%20Inquiry"
-                            class="btn btn-rose px-4 py-2 text-decoration-none">Chat me</a>
-                    </li>
-                </ul>
-            </div>
-        </div>
+  <!-- Floating Pill Navbar -->
+  <header class="nav-wrapper">
+    <nav class="pill-nav" aria-label="Main navigation">
+      <a href="#home" class="nav-brand">Khoirunnisa<span class="accent">.</span></a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a class="nav-link active" href="#home">Home</a></li>
+        <li><a class="nav-link" href="#services">Services</a></li>
+        <li><a class="nav-link" href="#experience">Experience</a></li>
+        <li><a class="nav-link" href="#portofolio">Portfolio</a></li>
+        <li><a class="nav-link" href="#skills">Skills</a></li>
+        <li><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
     </nav>
+  </header>
 
-    <!-- Main Container Wrap -->
-    <div class="container">
+  <main>
 
-        <!-- Hero Section -->
-        <section class="hero-section text-start" id="home">
-            <div class="row align-items-center g-5">
-                <div class="col-lg-7">
-                    <div class="status-badge mb-3">
-                        <span class="status-dot"></span>
-                        Open for Mobile Developer Roles
-                    </div>
-                    <h1 class="hero-title text-white">
-                        Building High-Performance <br>
-                        <span class="text-palette-gradient">Mobile Applications.</span>
-                    </h1>
-                    <p class="hero-subtitle mb-4">
-                        Hi, I'm <strong>Khoirunnisa</strong> — a Mobile Software Engineer with 3 years of professional
-                        experience building production-ready apps across logistics, public sector, healthcare,
-                        transport, and travel
-                        using <strong>Flutter</strong>, <strong>Native Kotlin</strong>, and <strong>React
-                            Native</strong>.
-                    </p>
-
-                    <div class="d-flex flex-wrap gap-3 mb-5">
-                        <a href="#tripbuddies"
-                            class="btn btn-rose py-3 px-4 d-inline-flex align-items-center gap-2 text-decoration-none">
-                            <span>Explore Flagship (TripBuddies)</span>
-                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
-                                viewBox="0 0 16 16">
-                                <path fill-rule="evenodd"
-                                    d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8z" />
-                            </svg>
-                        </a>
-                        <a href="mailto:work.khoirunnisa@gmail.com?Subject=Project%20Opportunity"
-                            class="btn btn-outline-glass py-3 px-4 text-decoration-none">
-                            Contact Me
-                        </a>
-                    </div>
-
-                    <!-- Quick Metrics Row -->
-                    <div class="row g-3">
-                        <div class="col-6 col-md-4">
-                            <div class="stat-box">
-                                <div class="stat-number">3 Yrs</div>
-                                <div class="stat-label">Experience</div>
-                            </div>
-                        </div>
-                        <div class="col-6 col-md-4">
-                            <div class="stat-box">
-                                <div class="stat-number">7+ Projects</div>
-                                <div class="stat-label">Production Enterprise</div>
-                            </div>
-                        </div>
-                        <div class="col-12 col-md-4">
-                            <div class="stat-box">
-                                <div class="stat-number">Top 10%</div>
-                                <div class="stat-label">Bangkit Distinction '23</div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Profile Card with Real Photo -->
-                <div class="col-lg-5 text-center">
-                    <div class="profile-card p-4 text-center position-relative overflow-hidden">
-                        <img src="img/khoirunnisa-profile.jpg" alt="Khoirunnisa Profile Photo"
-                            class="profile-img-frame mb-3">
-                        <h4 class="fw-bold text-white mb-2">Khoirunnisa</h4>
-                        <div class="d-flex justify-content-center gap-2 flex-wrap mb-3">
-                            <span class="badge badge-emerald">Mobile Software Engineer</span>
-                            <span class="badge badge-amber">Bangkit Distinction ('23)</span>
-                        </div>
-                        <p class="text-muted mb-3 px-3">
-                            Specializing in Clean Architecture, reactive state management (GetX/BLoC), location
-                            mapping SDKs, offline caching (Hive/SQLite), and hardware SDK integrations.
-                        </p>
-                        <div class="d-flex justify-content-center gap-2 flex-wrap">
-                            <span class="badge bg-danger">Flutter</span>
-                            <span class="badge bg-secondary">Dart</span>
-                            <span class="badge bg-danger">Kotlin</span>
-                            <span class="badge bg-secondary">Jetpack Compose</span>
-                            <span class="badge bg-danger">React Native</span>
-                            <span class="badge bg-secondary">TypeScript</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Core Specializations Section -->
-        <section class="specialization text-start" id="specialization">
-            <span class="section-tag">SPECIALIZATIONS</span>
-            <h2 class="section-title mb-4">Core Engineering Capabilities<span class="different">.</span></h2>
-
-            <div class="row g-4">
-                <!-- Column 1 -->
-                <div class="col-md-4">
-                    <div class="glass-card h-100 p-4">
-                        <div class="mb-3 d-inline-flex align-items-center justify-content-center"
-                            style="width: 50px; height: 50px; background: rgba(196, 73, 0, 0.15); border-radius: 12px; border: 1px solid rgba(196, 73, 0, 0.3);">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
-                                fill="none" stroke="#EFD6AC" stroke-width="2" stroke-linecap="round"
-                                stroke-linejoin="round">
-                                <rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect>
-                                <line x1="12" y1="18" x2="12.01" y2="18"></line>
-                            </svg>
-                        </div>
-                        <h5 class="fw-bold text-white mb-2" style="font-size: 20px;">Hybrid & Native Apps</h5>
-                        <p class="text-muted m-0">
-                            Cross-platform engineering with <strong>Flutter (Dart)</strong> & <strong>React Native
-                                (TypeScript)</strong>, and native Android with
-                            <strong>Kotlin & Jetpack Compose</strong>. Experienced in Clean Architecture, BLoC/GetX
-                            state management, and responsive UIs.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Column 2 -->
-                <div class="col-md-4">
-                    <div class="glass-card h-100 p-4">
-                        <div class="mb-3 d-inline-flex align-items-center justify-content-center"
-                            style="width: 50px; height: 50px; background: rgba(24, 58, 55, 0.6); border-radius: 12px; border: 1px solid rgba(239, 214, 172, 0.3);">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
-                                fill="none" stroke="#EFD6AC" stroke-width="2" stroke-linecap="round"
-                                stroke-linejoin="round">
-                                <path d="M12 2a8 8 0 0 0-8 8c0 5.25 8 12 8 12s8-6.75 8-12a8 8 0 0 0-8-8z"></path>
-                                <circle cx="12" cy="10" r="3"></circle>
-                            </svg>
-                        </div>
-                        <h5 class="fw-bold text-white mb-2" style="font-size: 20px;">Maps & Geolocation</h5>
-                        <p class="text-muted m-0">
-                            Integrating mapping SDKs (<strong>HERE Maps, Mapbox, OpenStreetMap, Esri ArcGIS</strong>)
-                            for freight logistics, live GPS tracking, vehicle height constraint routing, and circular
-                            geofence triggers.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Column 3 -->
-                <div class="col-md-4">
-                    <div class="glass-card h-100 p-4">
-                        <div class="mb-3 d-inline-flex align-items-center justify-content-center"
-                            style="width: 50px; height: 50px; background: rgba(67, 37, 52, 0.5); border-radius: 12px; border: 1px solid rgba(239, 214, 172, 0.3);">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
-                                fill="none" stroke="#EFD6AC" stroke-width="2" stroke-linecap="round"
-                                stroke-linejoin="round">
-                                <line x1="6" y1="3" x2="6" y2="15"></line>
-                                <circle cx="18" cy="6" r="3"></circle>
-                                <circle cx="6" cy="18" r="3"></circle>
-                                <path d="M18 9a9 9 0 0 1-9 9"></path>
-                            </svg>
-                        </div>
-                        <h5 class="fw-bold text-white mb-2" style="font-size: 20px;">IoT, Hardware & Security</h5>
-                        <p class="text-muted m-0">
-                            Hardware peripheral SDKs (ESC/POS thermal printers via Bluetooth/USB), real-time Firestore
-                            sync, AES-256 database encryption, and automated GitLab CI/CD with
-                            SonarQube.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Experience Timeline Section -->
-        <section class="experience text-start" id="experience">
-            <span class="section-tag">CAREER PATH</span>
-            <h2 class="section-title mb-4">Professional Work Experience<span class="different">.</span></h2>
-
-            <div class="timeline-container position-relative">
-                <div class="timeline-line position-absolute"></div>
-
-                <!-- Timeline Item 1 -->
-                <div class="timeline-item position-relative mb-5">
-                    <div class="timeline-node position-absolute"></div>
-                    <div class="glass-card p-4">
-                        <div class="row align-items-center mb-3">
-                            <div class="col-md-8">
-                                <h4 class="fw-bold text-white m-0" style="font-size: 20px;">Mobile Programmer</h4>
-                                <div class="text-muted fw-semibold">PT. Nutech Integrasi by Telkom Indonesia (Jakarta,
-                                    ID)</div>
-                            </div>
-                            <div class="col-md-4 text-md-end mt-2 mt-md-0">
-                                <span class="badge badge-emerald">Nov 2024 - Present</span>
-                            </div>
-                        </div>
-                        <ul class="ps-3 text-muted m-0">
-                            <li class="mb-2">Revamped the <strong>SiTolaut Ternak</strong> mobile application using
-                                <strong>React Native</strong>, personally developing Booking Plan, Contract, and Vessel
-                                Schedule features using AI-assisted development workflows with <strong>Gemini</strong>,
-                                <strong>OpenCode</strong>, and <strong>ChatGPT</strong>.
-                            </li>
-                            <li class="mb-2">Developed and enhanced new features for the <strong>Ferizy</strong> mobile
-                                application by <strong>ASDP</strong> using <strong>React Native</strong>.</li>
-                            <li class="mb-2">Built the <strong>Pos Indonesia</strong> logistics mobile application from
-                                scratch with <strong>Flutter</strong>, GetX, real-time GPS tracking, HERE Maps routing,
-                                and Hive offline synchronization.</li>
-                            <li class="mb-2">Maintained and improved features for <strong>C-Access (KAI
-                                    Commuter)</strong> railway mobile application deployed on Google Play.</li>
-                            <li class="mb-2">Revamped technician sparepart replacement workflows for the internal
-                                <strong>Operational Maintenance Mobile Application</strong> using
-                                <strong>Flutter</strong> and BLoC.
-                            </li>
-                            <li class="mb-1">Automated validation pipelines via <strong>GitLab CI/CD</strong> and
-                                enforced code quality with <strong>SonarQube</strong> and <strong>Sentry</strong>.</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Timeline Item 2 -->
-                <div class="timeline-item position-relative mb-5">
-                    <div class="timeline-node position-absolute"></div>
-                    <div class="glass-card p-4">
-                        <div class="row align-items-center mb-3">
-                            <div class="col-md-8">
-                                <h4 class="fw-bold text-white m-0" style="font-size: 20px;">Mobile Developer (Part-Time)
-                                </h4>
-                                <div class="text-muted fw-semibold">Chup Online sdn bhd (Selangor, MY)</div>
-                            </div>
-                            <div class="col-md-4 text-md-end mt-2 mt-md-0">
-                                <span class="badge badge-amber">Apr 2025 - Mar 2026</span>
-                            </div>
-                        </div>
-                        <ul class="ps-3 text-muted m-0">
-                            <li class="mb-2">Built clinic staff queue dashboards and patient transfer flows using
-                                <strong>Flutter</strong>.
-                            </li>
-                            <li class="mb-2">Developed self-service check-in kiosk application using native
-                                <strong>Kotlin</strong> and Jetpack Compose.
-                            </li>
-                            <li class="mb-2">Integrated hardware peripherals, including <strong>ESC/POS thermal ticket
-                                    printers</strong> over USB and Bluetooth.</li>
-                            <li class="mb-1">Monitored live application telemetry using <strong>Sentry</strong> and
-                                optimized runtime performance.</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Timeline Item 3 -->
-                <div class="timeline-item position-relative mb-5">
-                    <div class="timeline-node position-absolute"></div>
-                    <div class="glass-card p-4">
-                        <div class="row align-items-center mb-3">
-                            <div class="col-md-8">
-                                <h4 class="fw-bold text-white m-0" style="font-size: 20px;">Mobile Developer Intern</h4>
-                                <div class="text-muted fw-semibold">Chup Online sdn bhd (Selangor, MY)</div>
-                            </div>
-                            <div class="col-md-4 text-md-end mt-2 mt-md-0">
-                                <span class="badge bg-secondary">Oct 2024 - Apr 2025</span>
-                            </div>
-                        </div>
-                        <ul class="ps-3 text-muted m-0">
-                            <li class="mb-2">Implemented application logic using native <strong>Kotlin</strong>
-                                following Agile/Scrum methodologies.</li>
-                            <li class="mb-1">Resolved memory leaks, UI rendering lag, and data synchronization bugs
-                                under tight sprint deadlines.</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Timeline Item 4 -->
-                <div class="timeline-item position-relative mb-5">
-                    <div class="timeline-node position-absolute"></div>
-                    <div class="glass-card p-4">
-                        <div class="row align-items-center mb-3">
-                            <div class="col-md-8">
-                                <h4 class="fw-bold text-white m-0" style="font-size: 20px;">UI Designer & Mobile
-                                    Developer</h4>
-                                <div class="text-muted fw-semibold">PT. Kreasi Cyber Indonesia (Freelance)</div>
-                            </div>
-                            <div class="col-md-4 text-md-end mt-2 mt-md-0">
-                                <span class="badge bg-secondary">Feb 2023 - Dec 2023</span>
-                            </div>
-                        </div>
-                        <ul class="ps-3 text-muted m-0">
-                            <li class="mb-2">Designed high-fidelity mobile mockups in <strong>Figma</strong> and
-                                wireframes in Whimsical.</li>
-                            <li class="mb-1">Converted <strong>35+ high-fidelity screens</strong> into modular,
-                                clean-architecture Flutter views in 3 weeks.</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Timeline Item 5: Bangkit Academy -->
-                <div class="timeline-item position-relative">
-                    <div class="timeline-node position-absolute"></div>
-                    <div class="glass-card p-4">
-                        <div class="row align-items-center mb-3">
-                            <div class="col-md-8">
-                                <div class="d-flex align-items-center gap-2 flex-wrap mb-1">
-                                    <h4 class="fw-bold text-white m-0" style="font-size: 20px;">Mobile Development
-                                        Cohort</h4>
-                                    <span class="badge badge-amber" style="font-size: 13px;">Distinction Graduate (Top
-                                        10%)</span>
-                                </div>
-                                <div class="text-muted fw-semibold">Bangkit Academy led by Google, Tokopedia, Gojek, &
-                                    Traveloka</div>
-                            </div>
-                            <div class="col-md-4 text-md-end mt-2 mt-md-0">
-                                <span class="badge bg-secondary">Feb 2023 - Jul 2023</span>
-                            </div>
-                        </div>
-                        <ul class="ps-3 text-muted m-0">
-                            <li class="mb-2">Selected from <strong>67,387 interested applicants</strong> to join the
-                                intensive Bangkit Academy Mobile Development pathway.</li>
-                            <li class="mb-1">Awarded as a <strong>Distinction Graduate</strong> (ranking in the
-                                <strong>top 10%</strong> of Mobile Development Path students).
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Technical Expertise Section -->
-        <section class="skills text-start" id="skills">
-            <span class="section-tag">SKILLSET</span>
-            <h2 class="section-title mb-4">Technical Matrix<span class="different">.</span></h2>
-
-            <div class="glass-card p-4 p-md-5">
-                <div class="row g-4 text-start">
-                    <!-- Languages & Frameworks -->
-                    <div class="col-md-6 col-lg-3">
-                        <h5 class="fw-bold text-white mb-3" style="font-size: 17px;">Languages & Frameworks</h5>
-                        <div class="d-flex flex-wrap gap-2">
-                            <span class="badge bg-danger">Flutter</span>
-                            <span class="badge bg-secondary">Dart</span>
-                            <span class="badge bg-danger">Kotlin</span>
-                            <span class="badge bg-secondary">Jetpack Compose</span>
-                            <span class="badge bg-danger">React Native</span>
-                            <span class="badge bg-secondary">TypeScript</span>
-                            <span class="badge bg-secondary">REST API</span>
-                        </div>
-                    </div>
-                    <!-- Architecture & State -->
-                    <div class="col-md-6 col-lg-3">
-                        <h5 class="fw-bold text-white mb-3" style="font-size: 17px;">Architecture & State</h5>
-                        <div class="d-flex flex-wrap gap-2">
-                            <span class="badge bg-secondary">BLoC</span>
-                            <span class="badge bg-secondary">GetX</span>
-                            <span class="badge bg-secondary">MVVM</span>
-                            <span class="badge bg-secondary">Clean Architecture</span>
-                            <span class="badge bg-secondary">Hive (AES-256)</span>
-                            <span class="badge bg-secondary">SQLite</span>
-                        </div>
-                    </div>
-                    <!-- Maps & AI Tools -->
-                    <div class="col-md-6 col-lg-3">
-                        <h5 class="fw-bold text-white mb-3" style="font-size: 17px;">Maps & AI Tools</h5>
-                        <div class="d-flex flex-wrap gap-2">
-                            <span class="badge bg-secondary">HERE Maps</span>
-                            <span class="badge bg-secondary">OpenStreetMap</span>
-                            <span class="badge bg-secondary">Google Maps</span>
-                            <span class="badge bg-secondary">Esri ArcGIS</span>
-                            <span class="badge bg-secondary">Google Gemini AI</span>
-                            <span class="badge bg-secondary">OpenCode / ChatGPT</span>
-                        </div>
-                    </div>
-                    <!-- DevOps & Quality -->
-                    <div class="col-md-6 col-lg-3">
-                        <h5 class="fw-bold text-white mb-3" style="font-size: 17px;">DevOps & Hardware</h5>
-                        <div class="d-flex flex-wrap gap-2">
-                            <span class="badge bg-secondary">GitLab CI/CD</span>
-                            <span class="badge bg-secondary">SonarQube</span>
-                            <span class="badge bg-secondary">Sentry & Faro</span>
-                            <span class="badge bg-secondary">WSO2 Gateway</span>
-                            <span class="badge bg-secondary">ESC/POS Thermal</span>
-                            <span class="badge bg-secondary">Firebase (FCM)</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Portfolio Showcase Section -->
-        <section class="portofolio text-start" id="portofolio">
-            <span class="section-tag">PORTFOLIO SHOWCASE</span>
-            <h2 class="section-title mb-4">Featured Applications<span class="different">.</span></h2>
-
-            <!-- FLAGSHIP PROJECT: TripBuddies -->
-            <div id="tripbuddies" class="glass-card flagship-card p-4 p-md-5 mb-5 text-start">
-                <div class="row align-items-center g-4 g-lg-5">
-                    <!-- Hero Image Column -->
-                    <div class="col-lg-6">
-                        <div class="position-relative overflow-hidden rounded-3 border border-secondary shadow-lg">
-                            <img src="img/tripbuddies-hero.png" class="img-fluid rounded w-100 mockup-card-img"
-                                alt="TripBuddies Hero Showcase">
-                        </div>
-                        <!-- Play Store Status Alert Box -->
-                        <div
-                            class="notice-box mt-4 p-3.5 d-flex align-items-center justify-content-between flex-wrap gap-3">
-                            <div class="d-flex align-items-center gap-3">
-                                <span class="fs-3">⏳</span>
-                                <div>
-                                    <div class="fw-bold text-warning mb-1" style="font-size: 15.5px;">Google Play Store:
-                                        Under Review</div>
-                                    <div class="text-muted small" style="color: #EFD6AC !important;">
-                                        Akan tersedia di Play Store secepatnya. Unduh APK untuk mencoba!
-                                        <!-- Akan tersedia di Play Store secepatnya. Unduh APK atau tonton video demo! -->
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="d-flex gap-2 flex-wrap">
-                                <a href="https://tinyurl.com/TripBuddiesDownload" target="_blank"
-                                    class="btn btn-amber btn-sm py-2 px-3 fw-bold text-decoration-none">
-                                    Download APK
-                                </a>
-                                <!-- <a href="img/tripbuddies-demo.mp4" target="_blank"
-                                    class="btn btn-outline-glass btn-sm py-2 px-3 fw-bold text-decoration-none d-inline-flex align-items-center gap-1">
-                                    🎬 See Demo Video
-                                </a> -->
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Details Column -->
-                    <div class="col-lg-6 ps-lg-4 py-2">
-                        <div class="d-flex align-items-center gap-2 mb-3 flex-wrap">
-                            <span class="badge bg-danger">Flagship Mobile App</span>
-                            <span class="badge badge-amber">Cartoon Pastel Theme</span>
-                            <span class="badge badge-emerald">Offline First</span>
-                        </div>
-                        <h3 class="fw-bold text-white mb-3" style="font-size: 29px; line-height: 1.3;">Trip Buddies —
-                            Smart Group Travel &
-                            Expense Companion</h3>
-                        <p class="text-muted mb-4" style="font-size: 16px; line-height: 1.75;">
-                            Intelligent, offline-capable travel expense and itinerary companion built with a vibrant
-                            <strong>Cartoon Pastel Design System</strong>. Transforms standard manual split-bill
-                            management into an automated ecosystem using multimodal <strong>Gemini AI (Voice &
-                                OCR)</strong>, native geofencing, real-time FX conversion, dynamic budget pacing,
-                            mathematical debt minimization, interactive maps, and <strong>AES-256 database
-                                encryption</strong>.
-                        </p>
-
-                        <!-- Tech Stack Badges -->
-                        <div class="d-flex flex-wrap gap-2 mb-4">
-                            <span class="badge bg-danger">Flutter</span>
-                            <span class="badge bg-secondary">Gemini AI (Voice & OCR)</span>
-                            <span class="badge bg-secondary">flutter_map & Esri</span>
-                            <span class="badge bg-secondary">Native Geofencing</span>
-                            <span class="badge bg-secondary">Hive AES-256</span>
-                            <span class="badge bg-secondary">Bipartite Debt Minimizer</span>
-                        </div>
-
-                        <!-- Feature Bullet Highlights -->
-                        <ul class="ps-3 text-muted mb-0">
-                            <li class="mb-3"><strong>Smart Voice & OCR Input:</strong> Hands-free expense entry powered
-                                by Gemini AI transcribing natural audio & scanning receipt images.</li>
-                            <li class="mb-3"><strong>Multi-Payer & Itemized Split:</strong> Equal/custom splits with
-                                line item assignment & proportional Tax, Service, and Discount handling.</li>
-                            <li class="mb-3"><strong>Interactive Maps & Geofencing:</strong> Esri ArcGIS basemaps,
-                                real-time device location pin, and low-power 150m geofence arrival alerts.</li>
-                            <li class="mb-3"><strong>Debt Simplification Engine:</strong> Bipartite matching algorithm
-                                resolving group balances into minimal bank transfers with digital receipt cards & PDF
-                                export.</li>
-                            <li class="mb-0"><strong>Bank-Grade OS Security:</strong> Local database encrypted using
-                                AES-256 (HiveAesCipher).</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Screenshot Showcase Grid -->
-                <div class="mt-5 pt-4 border-top border-secondary">
-                    <h5 class="fw-bold text-white mb-4 text-center" style="font-size: 20px;">App Showcase & Feature
-                        Highlights</h5>
-                    <div class="row row-cols-2 row-cols-md-4 g-3">
-                        <div class="col">
-                            <div class="glass-card h-100 p-3 text-center border-0"
-                                style="background-color: rgba(4, 21, 31, 0.7) !important;">
-                                <img src="img/tripbuddies-quick-split.png"
-                                    class="img-fluid rounded mb-2 mockup-card-img" alt="Standalone Quick Split">
-                                <span class="fw-bold text-white d-block" style="font-size: 14.5px;">Quick Split</span>
-                                <span class="text-muted extra-small">Instant Hangout Splitter</span>
-                            </div>
-                        </div>
-                        <div class="col">
-                            <div class="glass-card h-100 p-3 text-center border-0"
-                                style="background-color: rgba(4, 21, 31, 0.7) !important;">
-                                <img src="img/tripbuddies-receipt.png" class="img-fluid rounded mb-2 mockup-card-img"
-                                    alt="Struk Digital Estetis">
-                                <span class="fw-bold text-white d-block" style="font-size: 14.5px;">Struk Digital</span>
-                                <span class="text-muted extra-small">Gemini AI Powered Card</span>
-                            </div>
-                        </div>
-                        <div class="col">
-                            <div class="glass-card h-100 p-3 text-center border-0"
-                                style="background-color: rgba(4, 21, 31, 0.7) !important;">
-                                <img src="img/tripbuddies-expense-log.png"
-                                    class="img-fluid rounded mb-2 mockup-card-img" alt="Catat Expense Bebas Ribet">
-                                <span class="fw-bold text-white d-block" style="font-size: 14.5px;">Itemized Split
-                                    Log</span>
-                                <span class="text-muted extra-small">Auto Tax & Service</span>
-                            </div>
-                        </div>
-                        <div class="col">
-                            <div class="glass-card h-100 p-3 text-center border-0"
-                                style="background-color: rgba(4, 21, 31, 0.7) !important;">
-                                <img src="img/tripbuddies-settlement.png" class="img-fluid rounded mb-2 mockup-card-img"
-                                    alt="Settle Utang Group Minimalis">
-                                <span class="fw-bold text-white d-block" style="font-size: 14.5px;">Debt
-                                    Simplification</span>
-                                <span class="text-muted extra-small">Minimal Bank Transfers</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Subsection: Enterprise & Commercial Production Applications -->
-            <h4 class="fw-bold text-white mb-2 mt-5" style="font-size: 24px;">Enterprise & Commercial Production
-                Applications</h4>
-            <p class="text-muted mb-4">
-                Field-tested applications developed for government ministries, state-owned enterprises (BUMN),
-                healthcare providers, and railway transit systems.
-            </p>
-
-            <div class="row row-cols-1 row-cols-md-2 g-4 text-start">
-
-                <!-- Project 1: Ternak Tol Laut – Ministry of Trade (Kemendag) -->
-                <div class="col">
-                    <div class="glass-card h-100 p-4">
-                        <div class="d-flex align-items-start justify-content-between flex-wrap gap-2 mb-2">
-                            <div>
-                                <h4 class="fw-bold text-white m-0" style="font-size: 20px;">Ternak Tol Laut</h4>
-                                <div class="text-dim fw-semibold" style="font-size: 13.5px;">Ministry of Trade
-                                    (Kemendag)</div>
-                            </div>
-                            <span class="badge badge-amber">In Development</span>
-                        </div>
-
-                        <div class="d-flex align-items-center gap-2 flex-wrap mb-3">
-                            <span class="badge bg-danger">React Native</span>
-                            <span class="badge bg-secondary">TypeScript</span>
-                            <span class="badge bg-secondary">REST API</span>
-                            <span class="badge bg-secondary">GitLab</span>
-                            <span class="badge bg-secondary">AI Tools (Gemini & ChatGPT)</span>
-                        </div>
-
-                        <p class="text-muted mb-3">
-                            Mobile application supporting business and operational processes for Indonesia's Sea Toll
-                            (Tol Laut) program under the Ministry of Trade. Revamped multiple business-critical features
-                            including transaction management, contract management, vessel scheduling, and an AI
-                            Assistant.
-                        </p>
-
-                        <ul class="ps-3 text-muted m-0">
-                            <li class="mb-2"><strong>Booking Plan:</strong> Developed end-to-end workflows for managing
-                                booking plan transactions and logistics records.</li>
-                            <li class="mb-2"><strong>Contract Management:</strong> Built contract-related workflows,
-                                data management, and operational validations.</li>
-                            <li class="mb-2"><strong>Vessel Schedule:</strong> Developed functionality for displaying,
-                                filtering, and managing maritime vessel schedule information.</li>
-                            <li class="mb-2"><strong>API Integration:</strong> Connected mobile features with backend
-                                REST APIs and handled structured response validation.</li>
-                            <li class="mb-0"><strong>AI-Assisted Velocity:</strong> Leveraged OpenCode, Google Gemini,
-                                and ChatGPT for enhanced debugging, code verification, and sprint productivity.</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Project 2: Logistics Mobile Application – Pos Indonesia -->
-                <div class="col">
-                    <div class="glass-card h-100 p-4">
-                        <div class="d-flex align-items-start justify-content-between flex-wrap gap-2 mb-2">
-                            <div>
-                                <h4 class="fw-bold text-white m-0" style="font-size: 20px;">Logistics Mobile Application
-                                </h4>
-                                <div class="text-dim fw-semibold" style="font-size: 13.5px;">Pos Indonesia</div>
-                            </div>
-                            <span class="badge badge-amber">In Deployment</span>
-                        </div>
-
-                        <div class="d-flex align-items-center gap-2 flex-wrap mb-3">
-                            <span class="badge bg-danger">Flutter</span>
-                            <span class="badge bg-secondary">Dart</span>
-                            <span class="badge bg-secondary">GetX</span>
-                            <span class="badge bg-secondary">HERE Maps</span>
-                            <span class="badge bg-secondary">OpenStreetMap</span>
-                            <span class="badge bg-secondary">Hive & SQLite</span>
-                            <span class="badge bg-secondary">WSO2</span>
-                            <span class="badge bg-secondary">FCM</span>
-                        </div>
-
-                        <p class="text-muted mb-3">
-                            Built from scratch to support freight logistics, real-time routing, and courier operational
-                            workflows across Indonesia, engineered to operate seamlessly even under unstable network
-                            conditions.
-                        </p>
-
-                        <ul class="ps-3 text-muted m-0">
-                            <li class="mb-2"><strong>Live GPS Tracking & Routing:</strong> Implemented real-time GPS
-                                tracking and vehicle constraint routing using HERE Maps and OpenStreetMap.</li>
-                            <li class="mb-2"><strong>Offline-First Synchronization:</strong> Engineered local caching
-                                and auto-sync with Hive and SQLite for uninterrupted field operations.</li>
-                            <li class="mb-2"><strong>Enterprise Gateway & Push:</strong> Connected with WSO2 API Gateway
-                                and Firebase Cloud Messaging (FCM) for instant task dispatches.</li>
-                            <li class="mb-0"><strong>Quality & Reliability:</strong> Authored unit and widget tests,
-                                integrated GitLab CI/CD, SonarQube quality gates, and Sentry/Faro monitoring.</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Project 3: C-Access Mobile Application – KAI Commuter -->
-                <div class="col">
-                    <div class="glass-card h-100 p-4 d-flex flex-column justify-content-between">
-                        <div>
-                            <div class="mb-2">
-                                <h4 class="fw-bold text-white m-0" style="font-size: 20px;">C-Access Mobile Application
-                                </h4>
-                                <div class="text-dim fw-semibold" style="font-size: 13.5px;">KAI Commuter</div>
-                            </div>
-
-                            <div class="d-flex align-items-center gap-2 flex-wrap mb-3">
-                                <span class="badge bg-danger">Flutter</span>
-                                <span class="badge bg-secondary">Dart</span>
-                                <span class="badge bg-secondary">Google Maps</span>
-                                <span class="badge bg-secondary">REST API</span>
-                                <span class="badge bg-secondary">Firebase (FCM)</span>
-                                <span class="badge bg-secondary">Sentry</span>
-                                <span class="badge bg-secondary">SonarQube</span>
-                            </div>
-
-                            <p class="text-muted mb-3">
-                                Official mobile application developed for KAI Commuter supporting railway passenger
-                                transportation, commuter schedules, station routes, and daily transit workflows for
-                                millions of passengers.
-                            </p>
-
-                            <ul class="ps-3 text-muted m-0">
-                                <li class="mb-2"><strong>Feature Maintenance & Improvements:</strong> Maintained and
-                                    evolved core mobile features according to business and passenger requirements.</li>
-                                <li class="mb-2"><strong>Location & Transit Workflows:</strong> Integrated Google Maps
-                                    and location services for enhanced station proximity and transit checks.</li>
-                                <li class="mb-2"><strong>Production Stability:</strong> Rapidly diagnosed and resolved
-                                    production issues, bugs, and API response discrepancies.</li>
-                                <li class="mb-0"><strong>DevOps & Quality:</strong> Enforced CI/CD deployment standards
-                                    via GitLab CI/CD and tracked health metrics with Sentry and SonarQube.</li>
-                            </ul>
-                        </div>
-
-                        <div class="mt-4 pt-3 border-top border-secondary">
-                            <a href="https://play.google.com/store/apps/details?id=com.commuter.caccess" target="_blank"
-                                class="btn btn-outline-glass btn-sm py-1.5 px-3 text-decoration-none extra-small d-inline-flex align-items-center gap-1">
-                                <span>View on Google Play</span>
-                                <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="currentColor"
-                                    viewBox="0 0 16 16">
-                                    <path fill-rule="evenodd"
-                                        d="M8.636 3.5a.5.5 0 0 0-.5-.5H1.5A1.5 1.5 0 0 0 0 4.5v10A1.5 1.5 0 0 0 1.5 16h10a1.5 1.5 0 0 0 1.5-1.5V7.864a.5.5 0 0 0-1 0V14.5a.5.5 0 0 1-.5.5h-10a.5.5 0 0 1-.5-.5v-10a.5.5 0 0 1 .5-.5h6.636a.5.5 0 0 0 .5-.5z" />
-                                    <path fill-rule="evenodd"
-                                        d="M16 .5a.5.5 0 0 0-.5-.5h-5a.5.5 0 0 0 0 1h3.793L6.146 9.146a.5.5 0 1 0 .708.708L15 1.707V5.5a.5.5 0 0 0 1 0v-5z" />
-                                </svg>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 4: Operational Maintenance Mobile Application – Nutech Integrasi -->
-                <div class="col">
-                    <div class="glass-card h-100 p-4">
-                        <div class="d-flex align-items-start justify-content-between flex-wrap gap-2 mb-2">
-                            <div>
-                                <h4 class="fw-bold text-white m-0" style="font-size: 20px;">Operational Maintenance App
-                                </h4>
-                                <div class="text-dim fw-semibold" style="font-size: 13.5px;">PT Nutech Integrasi</div>
-                            </div>
-                            <span class="badge badge-emerald">Internal Company Application</span>
-                        </div>
-
-                        <div class="d-flex align-items-center gap-2 flex-wrap mb-3">
-                            <span class="badge bg-danger">Flutter</span>
-                            <span class="badge bg-secondary">Dart</span>
-                            <span class="badge bg-secondary">BLoC</span>
-                            <span class="badge bg-secondary">REST API</span>
-                            <span class="badge bg-secondary">GitLab</span>
-                        </div>
-
-                        <p class="text-muted mb-3">
-                            An internal operational maintenance mobile application utilized by field technicians to
-                            conduct equipment maintenance, servicing workflows, and technical operational procedures.
-                        </p>
-
-                        <ul class="ps-3 text-muted m-0">
-                            <li class="mb-2"><strong>Sparepart Replacement Revamp:</strong> Re-architected the complete
-                                sparepart replacement workflow for technicians.</li>
-                            <li class="mb-2"><strong>BLoC Architecture:</strong> Developed responsive mobile UI and
-                                predictable business logic using BLoC state management.</li>
-                            <li class="mb-2"><strong>Backend API Integration:</strong> Synced sparepart catalogs,
-                                request approvals, and technician logs with backend REST APIs.</li>
-                            <li class="mb-0"><strong>Testing & Maintenance:</strong> Executed feature testing, resolved
-                                sprint defects, and maintained ongoing application enhancements.</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Project 5: Patient Self-Service Kiosk Application – Chup Online Sdn Bhd -->
-                <div class="col">
-                    <div class="glass-card h-100 p-4">
-                        <div class="d-flex align-items-start justify-content-between flex-wrap gap-2 mb-2">
-                            <div>
-                                <h4 class="fw-bold text-white m-0" style="font-size: 20px;">Patient Self-Service Kiosk
-                                </h4>
-                                <div class="text-dim fw-semibold" style="font-size: 13.5px;">Chup Online Sdn Bhd</div>
-                            </div>
-                            <span class="badge badge-emerald">Internal Clinic Distribution</span>
-                        </div>
-
-                        <div class="d-flex align-items-center gap-2 flex-wrap mb-3">
-                            <span class="badge bg-danger">Kotlin</span>
-                            <span class="badge bg-secondary">Jetpack Compose</span>
-                            <span class="badge bg-secondary">MVVM</span>
-                            <span class="badge bg-secondary">Android Kiosk</span>
-                            <span class="badge bg-secondary">ESC/POS Printing</span>
-                            <span class="badge bg-secondary">REST API</span>
-                        </div>
-
-                        <p class="text-muted mb-3">
-                            An Android-based patient self-service kiosk application designed to automate hospital
-                            registration, appointment arrival check-in, and clinic queue management.
-                        </p>
-
-                        <ul class="ps-3 text-muted m-0">
-                            <li class="mb-2"><strong>Patient Check-In & Queuing:</strong> Built patient
-                                self-registration, barcode scanning, and queue ticketing workflows.</li>
-                            <li class="mb-2"><strong>Hardware Peripheral Integration:</strong> Integrated ESC/POS
-                                thermal ticket printers via USB and Bluetooth for instant ticket dispatch.</li>
-                            <li class="mb-2"><strong>Jetpack Compose UI:</strong> Designed touch-accessible,
-                                high-contrast kiosk screens following Clean MVVM architecture.</li>
-                            <li class="mb-0"><strong>On-Device Testing:</strong> Performed comprehensive verification
-                                directly on physical hospital kiosk hardware terminals.</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Project 6: Hospital Staff Management Application – Chup Online Sdn Bhd -->
-                <div class="col">
-                    <div class="glass-card h-100 p-4">
-                        <div class="d-flex align-items-start justify-content-between flex-wrap gap-2 mb-2">
-                            <div>
-                                <h4 class="fw-bold text-white m-0" style="font-size: 20px;">Hospital Staff Management
-                                    App</h4>
-                                <div class="text-dim fw-semibold" style="font-size: 13.5px;">Chup Online Sdn Bhd</div>
-                            </div>
-                            <span class="badge badge-emerald">Internal Clinic Distribution</span>
-                        </div>
-
-                        <div class="d-flex align-items-center gap-2 flex-wrap mb-3">
-                            <span class="badge bg-danger">Flutter</span>
-                            <span class="badge bg-secondary">Dart</span>
-                            <span class="badge bg-secondary">Android Tablet</span>
-                            <span class="badge bg-secondary">Figma / Wireframes</span>
-                            <span class="badge bg-secondary">REST API</span>
-                            <span class="badge bg-secondary">Git</span>
-                        </div>
-
-                        <p class="text-muted mb-3">
-                            A tablet-based mobile application built from scratch to empower hospital practitioners with
-                            real-time appointment management, room transfers, and clinical staff service operations.
-                        </p>
-
-                        <ul class="ps-3 text-muted m-0">
-                            <li class="mb-2"><strong>Clinical Workflows:</strong> Implemented doctor appointment
-                                schedules, patient room transfer tracking, and staff service logs.</li>
-                            <li class="mb-2"><strong>Tablet-Optimized UI:</strong> Converted Figma design wireframes
-                                into ergonomic tablet layouts with responsive grid adaptations.</li>
-                            <li class="mb-2"><strong>Backend Integration:</strong> Synced clinic operational data,
-                                patient records, and live status with backend REST APIs.</li>
-                            <li class="mb-0"><strong>Agile Execution:</strong> Collaborated across sprints, fixing
-                                defects and testing clinical workflows through final delivery.</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Companion App: Chup TV Queue Display App -->
-                <div class="col">
-                    <div class="glass-card h-100 p-4">
-                        <div class="d-flex align-items-start justify-content-between flex-wrap gap-2 mb-2">
-                            <div>
-                                <h4 class="fw-bold text-white m-0" style="font-size: 20px;">Chup TV Queue Display App
-                                </h4>
-                                <div class="text-dim fw-semibold" style="font-size: 13.5px;">Chup Online Sdn Bhd</div>
-                            </div>
-                            <span class="badge badge-emerald">Internal Clinic Distribution</span>
-                        </div>
-
-                        <div class="d-flex align-items-center gap-2 flex-wrap mb-3">
-                            <span class="badge bg-danger">Kotlin</span>
-                            <span class="badge bg-secondary">Android TV OS</span>
-                            <span class="badge bg-secondary">ExoPlayer</span>
-                            <span class="badge bg-secondary">Text-To-Speech</span>
-                            <span class="badge bg-secondary">Firestore</span>
-                        </div>
-
-                        <p class="text-muted mb-3">
-                            Native Android TV application installed in hospital waiting rooms to stream healthcare media
-                            content and announce patient queue calls in real time.
-                        </p>
-
-                        <ul class="ps-3 text-muted m-0">
-                            <li class="mb-2"><strong>Real-time Telemetry:</strong> Configured Firestore listeners for
-                                low-latency patient queue updates and call broadcasts.</li>
-                            <li class="mb-2"><strong>Video Streaming:</strong> Integrated ExoPlayer for smooth
-                                high-definition video loops and hospital announcements.</li>
-                            <li class="mb-0"><strong>Voice Announcements:</strong> Implemented multilingual Android
-                                Text-To-Speech (TTS) for automated room and queue calling.</li>
-                        </ul>
-                    </div>
-                </div>
-
-            </div>
-
-            <!-- Subsection: Open Source -->
-            <h4 class="fw-bold text-white mb-4 mt-5" style="font-size: 24px;">Open Source Implementations</h4>
-
-            <div class="glass-card p-4 mb-5">
-                <div class="row align-items-center">
-                    <div class="col-md-5 mb-3 mb-md-0">
-                        <img src="img/portofolio-resto-tab.png" class="img-fluid rounded mockup-card-img"
-                            alt="POS Resto Tablet App">
-                    </div>
-                    <div class="col-md-7 ps-md-4">
-                        <h4 class="fw-bold text-white m-0" style="font-size: 20px;">POS Resto (Tablet Version)</h4>
-                        <div class="my-3 d-flex flex-wrap gap-2">
-                            <span class="badge bg-danger">Flutter</span>
-                            <span class="badge bg-secondary">BLoC</span>
-                            <span class="badge bg-secondary">SQLite</span>
-                            <span class="badge bg-secondary">Laravel (Sanctum)</span>
-                        </div>
-                        <p class="text-muted mb-3">
-                            Offline-first Point of Sale application designed for tablet screen formats, featuring
-                            product cart workflows, local receipt storage, and thermal printer sync.
-                        </p>
-                        <a href="https://github.com/my-khoirunnisa/flutter-pos-tab" target="_blank"
-                            class="btn btn-outline-glass btn-sm py-2 px-3 text-decoration-none">View Source Code</a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Subsection: UI/UX Design -->
-            <h4 class="fw-bold text-white mb-4 mt-5" style="font-size: 24px;">UI/UX Design & Prototyping</h4>
-            <p class="text-muted mb-4">
-                My UI/UX background enables me to design intuitive interfaces and implement them pixel-perfectly in
-                Flutter and Kotlin.
-            </p>
-            <div class="row row-cols-1 row-cols-sm-2 row-cols-md-2 g-3">
-                <div class="col mb-3">
-                    <img src="img/portofolio-2.png" class="img-fluid rounded glass-card mb-3 mockup-card-img"
-                        alt="Healthcare Layout UI">
-                    <img src="img/portofolio-3.png" class="img-fluid rounded glass-card mb-3 mockup-card-img"
-                        alt="Healthcare Detail UI">
-                    <img src="img/portofolio-3(2).png" class="img-fluid rounded glass-card mb-3 mockup-card-img"
-                        alt="Queue Manager UI">
-                </div>
-                <div class="col mb-3">
-                    <img src="img/portofolio-1.png" class="img-fluid rounded glass-card mb-3 mockup-card-img"
-                        alt="Pos Indonesia Mockup UI">
-                    <img src="img/portofolio-5.png" class="img-fluid rounded glass-card mb-3 mockup-card-img"
-                        alt="Finplan Landing Revamp UI">
-                    <img src="img/portofolio-51.png" class="img-fluid rounded glass-card mb-3 mockup-card-img"
-                        alt="Finplan Detail UI">
-                </div>
-            </div>
-        </section>
-
-    </div> <!-- End Container -->
-
-    <!-- Footer -->
-    <footer>
-        <div class="container">
-            <div class="row g-4 align-items-center">
-                <div class="col-md-6 text-start">
-                    <div class="d-flex align-items-center gap-3 mb-3">
-                        <img src="img/khoirunnisa-profile.jpg" class="img-fluid rounded-circle" alt="Khoirunnisa Avatar"
-                            style="width: 58px; height: 58px; border: 2px solid var(--accent-primary); object-fit: cover;">
-                        <div>
-                            <h5 class="fw-bold text-white m-0">Khoirunnisa</h5>
-                            <span class="text-muted">Mobile Software Engineer</span>
-                        </div>
-                    </div>
-                    <p class="text-muted m-0" style="max-width: 440px;">
-                        Feel free to reach out if you have any questions or would like to collaborate on mobile
-                        projects!
-                    </p>
-                    <a href="mailto:work.khoirunnisa@gmail.com?Subject=Collaboration"
-                        class="btn btn-rose btn-sm mt-3 px-3 py-2 text-decoration-none">
-                        Send Message
-                    </a>
-                </div>
-                <div class="col-md-6 text-start text-md-end">
-                    <ul class="list-inline mb-3">
-                        <li class="list-inline-item me-3">
-                            <a href="https://github.com/my-khoirunnisa" target="_blank">
-                                <img src="img/github.png" alt="GitHub" width="24">
-                            </a>
-                        </li>
-                        <li class="list-inline-item me-3">
-                            <a href="https://www.linkedin.com/in/khoirunnisa-2431b31b4/" target="_blank">
-                                <img src="img/linkedin.png" alt="LinkedIn" width="24">
-                            </a>
-                        </li>
-                        <li class="list-inline-item">
-                            <a href="mailto:work.khoirunnisa@gmail.com">
-                                <img src="img/email.png" alt="Email" width="24">
-                            </a>
-                        </li>
-                    </ul>
-                    <div class="text-muted extra-small">
-                        © 2026 my-khoirunnisa • Portfolio
-                    </div>
-                </div>
-            </div>
+    <!-- =====================================
+         HERO SECTION (LIGHT)
+         ===================================== -->
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-header">
+          <div class="hero-eyebrow">
+            <span class="status-dot"></span>
+            Open for Mobile Developer Roles
+          </div>
+          <h1 class="hero-title">
+            I'm <span class="accent">Khoirunnisa'</span>,<br>
+            Mobile Software Engineer
+            <svg class="hero-sparkle" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+              <path d="M8 26L14 10" stroke="currentColor" stroke-width="3" stroke-linecap="round" />
+              <path d="M18 28L28 16" stroke="currentColor" stroke-width="3" stroke-linecap="round" />
+              <path d="M22 33L33 28" stroke="currentColor" stroke-width="3" stroke-linecap="round" />
+            </svg>
+          </h1>
         </div>
-    </footer>
 
-    <!-- Bootstrap Bundle JS -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
-        crossorigin="anonymous"></script>
+        <div class="hero-stage">
+          <!-- Left Bio Quote -->
+          <div class="hero-quote">
+            <svg class="quote-icon" width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M10 7H6a3 3 0 0 0-3 3v4a3 3 0 0 0 3 3h1v2a1 1 0 0 1-1 1H5v2h1a3 3 0 0 0 3-3V7zm11 0h-4a3 3 0 0 0-3 3v4a3 3 0 0 0 3 3h1v2a1 1 0 0 1-1 1h-1v2h1a3 3 0 0 0 3-3V7z" />
+            </svg>
+            <p>
+              Building production-ready mobile apps across logistics, public sector, healthcare, transport, and travel
+              using Flutter, Native Kotlin, and React Native.
+            </p>
+            <div class="hero-metrics">
+              <div>
+                <span class="metric-val">2+ Yrs</span>
+                <span class="metric-label">Experience</span>
+              </div>
+              <div>
+                <span class="metric-val">7+ Apps</span>
+                <span class="metric-label">Production</span>
+              </div>
+              <div>
+                <span class="metric-val">Top 10%</span>
+                <span class="metric-label">Bangkit '23</span>
+              </div>
+            </div>
+          </div>
 
-    <!-- Active Navbar Link & Scroll Spy Script -->
-    <script>
-        document.addEventListener('DOMContentLoaded', function () {
-            const navLinks = document.querySelectorAll('.navbar-nav .nav-link');
-            const sections = document.querySelectorAll('section[id]');
+          <!-- Center Real Photo + Semicircle + Dual Pill CTA -->
+          <div class="hero-visual">
+            <div class="hero-backdrop" aria-hidden="true"></div>
+            <img src="img/khoirunnisa-profile-cutout.png?v=blend1" alt="Khoirunnisa" class="hero-avatar">
+            <div class="hero-cta-pill">
+              <a href="#portofolio" class="btn-pill-primary">
+                <span>Portfolio</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </a>
+              <a href="mailto:work.khoirunnisa@gmail.com?Subject=Mobile%20Developer%20Inquiry" class="btn-pill-ghost">
+                Hire me
+              </a>
+            </div>
+          </div>
 
-            // 1. Click Handler: Immediately switch active state and collapse mobile menu
-            navLinks.forEach(link => {
-                link.addEventListener('click', function () {
-                    const href = this.getAttribute('href');
-                    if (href && href.startsWith('#')) {
-                        navLinks.forEach(l => l.classList.remove('active'));
-                        this.classList.add('active');
+          <!-- Right Tech Stack Bubbles -->
+          <div class="hero-stack">
+            <div class="stack-bubble" title="Flutter">
+              <img src="img/flutter.png" alt="Flutter">
+            </div>
+            <div class="stack-bubble" title="Kotlin">
+              <img src="img/kotlin-logo.png" alt="Kotlin">
+            </div>
+            <div class="stack-bubble" title="React Native & TypeScript">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#04151F" stroke-width="1.6"
+                aria-label="React Native">
+                <circle cx="12" cy="12" r="2.2" fill="#C44900" stroke="none"></circle>
+                <ellipse cx="12" cy="12" rx="9.5" ry="3.8"></ellipse>
+                <ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(60 12 12)"></ellipse>
+                <ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(120 12 12)"></ellipse>
+              </svg>
+            </div>
+            <span class="stack-caption">Flutter · Kotlin · React Native</span>
+          </div>
+        </div>
+      </div>
+    </section>
 
-                        // Collapse mobile navbar if expanded
-                        const navbarCollapse = document.getElementById('navbarNav');
-                        if (navbarCollapse && navbarCollapse.classList.contains('show')) {
-                            const bsCollapse = bootstrap.Collapse.getInstance(navbarCollapse) || new bootstrap.Collapse(navbarCollapse);
-                            bsCollapse.hide();
-                        }
-                    }
-                });
-            });
+    <!-- =====================================
+         MY SERVICES SECTION (DARK ROUNDED)
+         ===================================== -->
+    <div class="dark-section-shell">
+      <section class="dark-section" id="services">
+        <div class="container">
+          <div class="section-header-split">
+            <h2 class="section-heading">My <span class="accent">Services</span></h2>
+            <p class="section-intro">
+              Core engineering capabilities spanning cross-platform & native mobile architecture, real-time mapping
+              SDKs, and hardware-integrated enterprise workflows.
+            </p>
+          </div>
 
-            // 2. Scroll Handler: Dynamically update active link on scroll
-            const observerOptions = {
-                root: null,
-                rootMargin: '-20% 0px -55% 0px',
-                threshold: 0
-            };
+          <div class="services-grid">
+            <!-- Service 1 -->
+            <article class="service-card">
+              <div class="service-card-top">
+                <h3>Hybrid & Native Apps</h3>
+                <p>
+                  Cross-platform engineering with Flutter (Dart) & React Native (TypeScript), and native Android with
+                  Kotlin & Jetpack Compose using Clean Architecture and BLoC/GetX.
+                </p>
+              </div>
+              <div class="service-preview">
+                <div class="preview-layer-back" aria-hidden="true"></div>
+                <div class="preview-layer-mid" aria-hidden="true"></div>
+                <div class="preview-frame">
+                  <img src="img/tripbuddies-hero.png" alt="Hybrid and Native Mobile App Preview">
+                  <a href="#portofolio" class="service-arrow" aria-label="Explore Hybrid and Native Apps">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                      stroke-linecap="round" stroke-linejoin="round">
+                      <line x1="7" y1="17" x2="17" y2="7"></line>
+                      <polyline points="7 7 17 7 17 17"></polyline>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </article>
 
-            const observer = new IntersectionObserver((entries) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        const id = entry.target.getAttribute('id');
-                        if (id) {
-                            navLinks.forEach(link => {
-                                if (link.getAttribute('href') === '#' + id) {
-                                    link.classList.add('active');
-                                } else {
-                                    link.classList.remove('active');
-                                }
-                            });
-                        }
-                    }
-                });
-            }, observerOptions);
+            <!-- Service 2 -->
+            <article class="service-card">
+              <div class="service-card-top">
+                <h3>Maps & Geolocation</h3>
+                <p>
+                  Integrating HERE Maps, Mapbox, OpenStreetMap, and Esri ArcGIS for freight logistics, live GPS
+                  tracking, vehicle height routing, and circular geofence triggers.
+                </p>
+              </div>
+              <div class="service-preview">
+                <div class="preview-layer-back" aria-hidden="true"></div>
+                <div class="preview-layer-mid" aria-hidden="true"></div>
+                <div class="preview-frame">
+                  <img src="img/portofolio-1.png" alt="Maps and Geolocation UI Preview">
+                  <a href="#commercial-apps" class="service-arrow" aria-label="Explore Maps and Geolocation Projects">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                      stroke-linecap="round" stroke-linejoin="round">
+                      <line x1="7" y1="17" x2="17" y2="7"></line>
+                      <polyline points="7 7 17 7 17 17"></polyline>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </article>
 
-            sections.forEach(section => observer.observe(section));
+            <!-- Service 3 -->
+            <article class="service-card">
+              <div class="service-card-top">
+                <h3>IoT, Hardware & Security</h3>
+                <p>
+                  Hardware peripheral SDKs (ESC/POS thermal printers via Bluetooth/USB), real-time Firestore sync,
+                  AES-256 database encryption, and GitLab CI/CD with SonarQube.
+                </p>
+              </div>
+              <div class="service-preview">
+                <div class="preview-layer-back" aria-hidden="true"></div>
+                <div class="preview-layer-mid" aria-hidden="true"></div>
+                <div class="preview-frame">
+                  <img src="img/portofolio-resto-tab.png" alt="IoT Hardware and POS Preview">
+                  <a href="#commercial-apps" class="service-arrow" aria-label="Explore Hardware and Security Projects">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                      stroke-linecap="round" stroke-linejoin="round">
+                      <line x1="7" y1="17" x2="17" y2="7"></line>
+                      <polyline points="7 7 17 7 17 17"></polyline>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- =====================================
+         MY WORK EXPERIENCE (LIGHT TIMELINE)
+         ===================================== -->
+    <section class="experience-section" id="experience">
+      <div class="container">
+        <div class="section-header-center">
+          <h2 class="section-heading">My <span class="accent">Work Experience</span></h2>
+        </div>
+
+        <div class="timeline">
+          <!-- Item 1 -->
+          <div class="timeline-row">
+            <div class="timeline-left">
+              <div class="timeline-company">PT. Nutech Integrasi</div>
+              <div class="timeline-location">by Telkom Indonesia · Jakarta, ID</div>
+              <div class="timeline-period">Nov 2024 – Present</div>
+            </div>
+            <div class="timeline-axis" aria-hidden="true">
+              <span class="timeline-node"></span>
+            </div>
+            <div class="timeline-right">
+              <div class="timeline-role-wrap">
+                <h3 class="timeline-role">Mobile Programmer</h3>
+              </div>
+              <ul class="timeline-list">
+                <li>Revamped <strong>SiTolaut Ternak</strong> using <strong>React Native</strong> (Booking Plan,
+                  Contract, Vessel Schedule) with AI-assisted workflows using Gemini, OpenCode, and ChatGPT.</li>
+                <li>Developed and enhanced new features for <strong>Ferizy (ASDP)</strong> using React Native.</li>
+                <li>Built the <strong>Pos Indonesia</strong> freight &amp; dispatch app with <strong>Flutter</strong>,
+                  GetX, live GPS tracking, truck-constrained routing (<strong>HERE Maps</strong> &amp; OpenStreetMap),
+                  and offline-first sync via <strong>Hive &amp; SQLite</strong>.</li>
+                <li>Executed API integration and regression testing using <strong>Postman</strong> for the <strong>GLID
+                    Ultimate</strong> logistics platform (Pos Indonesia) to ensure endpoint and schema validity.</li>
+                <li>Maintained <strong>C-Access (KAI Commuter)</strong> on Google Play and revamped internal
+                  <strong>Operational Maintenance</strong> workflows with Flutter &amp; BLoC.</li>
+                <li>Standardized delivery with <strong>unit &amp; widget test suites</strong>, automated <strong>GitLab
+                    CI/CD</strong> pipelines with SonarQube quality gates, and proactive <strong>Sentry</strong>
+                  monitoring.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="timeline-row">
+            <div class="timeline-left">
+              <div class="timeline-company">Chup Online Sdn Bhd</div>
+              <div class="timeline-location">Selangor, MY</div>
+              <div class="timeline-period">Apr 2025 – Mar 2026</div>
+            </div>
+            <div class="timeline-axis" aria-hidden="true">
+              <span class="timeline-node node-dark"></span>
+            </div>
+            <div class="timeline-right">
+              <div class="timeline-role-wrap">
+                <h3 class="timeline-role">Mobile Developer (Part-Time)</h3>
+              </div>
+              <ul class="timeline-list">
+                <li>Engineered hospital staff administration &amp; queue dashboards and intra-hospital patient transfer
+                  flows using <strong>Flutter</strong> and <strong>GetX</strong>.</li>
+                <li>Developed an interactive self-service check-in kiosk app using native <strong>Kotlin</strong> and
+                  <strong>Jetpack Compose</strong>, integrating <strong>ESC/POS thermal printers</strong> over USB and
+                  Bluetooth.</li>
+                <li>Architected an <strong>Android TV queue display</strong> application using <strong>Kotlin</strong>,
+                  <strong>Firestore</strong> real-time listeners, <strong>ExoPlayer</strong> media streaming, and
+                  <strong>Text-to-Speech (TTS)</strong> announcements.</li>
+                <li>Integrated <strong>Sentry</strong> for remote crash analysis and error reporting across client
+                  hospital deployments.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="timeline-row">
+            <div class="timeline-left">
+              <div class="timeline-company">Chup Online Sdn Bhd</div>
+              <div class="timeline-location">Selangor, MY</div>
+              <div class="timeline-period">Oct 2024 – Apr 2025</div>
+            </div>
+            <div class="timeline-axis" aria-hidden="true">
+              <span class="timeline-node"></span>
+            </div>
+            <div class="timeline-right">
+              <div class="timeline-role-wrap">
+                <h3 class="timeline-role">Mobile Developer Intern</h3>
+              </div>
+              <ul class="timeline-list">
+                <li>Partnered with cross-functional Agile/Scrum teams to ship hospital management UI components and
+                  <strong>RESTful endpoints</strong> under strict 2-week sprint cycles.</li>
+                <li>Refactored legacy network modules and state containers in native <strong>Kotlin</strong>, resolving
+                  critical UI rendering freezes, memory leaks, and data sync bugs.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Item 4 -->
+          <div class="timeline-row">
+            <div class="timeline-left">
+              <div class="timeline-company">PT. Kreasi Cyber Indonesia</div>
+              <div class="timeline-location">Bondowoso, ID · Freelance</div>
+              <div class="timeline-period">Feb 2023 – Dec 2023</div>
+            </div>
+            <div class="timeline-axis" aria-hidden="true">
+              <span class="timeline-node node-dark"></span>
+            </div>
+            <div class="timeline-right">
+              <div class="timeline-role-wrap">
+                <h3 class="timeline-role">UI Designer &amp; Mobile Developer</h3>
+              </div>
+              <ul class="timeline-list">
+                <li>Collaborated with a team of <strong>3 developers</strong>, designing low-fidelity wireframes in
+                  <strong>Whimsical</strong> and high-fidelity UI mockups in <strong>Figma</strong>.</li>
+                <li>Converted <strong>35+ high-fidelity screens</strong> into modular, clean-architecture
+                  <strong>Flutter</strong> views within 3 weeks.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Item 5 -->
+          <div class="timeline-row">
+            <div class="timeline-left">
+              <div class="timeline-company">Bangkit Academy</div>
+              <div class="timeline-location">Google, Tokopedia, Gojek & Traveloka</div>
+              <div class="timeline-period">Feb 2023 – Jul 2023</div>
+            </div>
+            <div class="timeline-axis" aria-hidden="true">
+              <span class="timeline-node"></span>
+            </div>
+            <div class="timeline-right">
+              <div class="timeline-role-wrap">
+                <h3 class="timeline-role">Mobile Development Cohort</h3>
+                <span class="distinction-pill">Distinction Graduate · Top 10%</span>
+              </div>
+              <ul class="timeline-list">
+                <li>Selected from <strong>67,387 applicants</strong>; achieved an average score of
+                  <strong>92.79/100.00</strong> and graduated in the <strong>top 10%</strong> with Distinction.</li>
+                <li>Conducted UX research, wireframing, storyboarding, and native <strong>Kotlin</strong> Android
+                  feature development for a <strong>Rice Leaf Disease Detection</strong> mobile application.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================
+         PORTFOLIO SHOWCASE (DARK ROUNDED)
+         ===================================== -->
+    <div class="dark-section-shell">
+      <section class="dark-section" id="portofolio">
+        <div class="container">
+          <div class="portfolio-header">
+            <h2 class="section-heading">Lets have a look at<br>my <span class="accent">Portfolio</span></h2>
+            <a href="#commercial-apps" class="btn-pill-primary">See All</a>
+          </div>
+
+          <!-- Interactive Featured Carousel -->
+          <div class="carousel-viewport">
+            <div class="carousel-track" id="carouselTrack">
+              <div class="carousel-card is-active" data-index="0">
+                <img src="img/tripbuddies-hero.png" alt="TripBuddies Smart Group Travel App">
+                <div class="carousel-overlay">
+                  <span class="carousel-arrow-btn" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                      stroke-linecap="round" stroke-linejoin="round">
+                      <line x1="5" y1="12" x2="19" y2="12"></line>
+                      <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                  </span>
+                  <div>
+                    <div class="carousel-card-sub">Flagship Mobile App</div>
+                    <div class="carousel-card-title">TripBuddies</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="carousel-card" data-index="1">
+                <img src="img/portofolio-resto-tab.png" alt="POS Resto Tablet App">
+                <div class="carousel-overlay">
+                  <span class="carousel-arrow-btn" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                      stroke-linecap="round" stroke-linejoin="round">
+                      <line x1="5" y1="12" x2="19" y2="12"></line>
+                      <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                  </span>
+                  <div>
+                    <div class="carousel-card-sub">Open Source · Flutter</div>
+                    <div class="carousel-card-title">POS Resto Tablet</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="carousel-card" data-index="2">
+                <img src="img/portofolio-1.png" alt="Explore Travel UI/UX Concept">
+                <div class="carousel-overlay">
+                  <span class="carousel-arrow-btn" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                      stroke-linecap="round" stroke-linejoin="round">
+                      <line x1="5" y1="12" x2="19" y2="12"></line>
+                      <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                  </span>
+                  <div>
+                    <div class="carousel-card-sub">UI/UX Design & Prototyping</div>
+                    <div class="carousel-card-title">Travel & Logistics UI</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="carousel-card" data-index="3">
+                <img src="img/portofolio-2.png" alt="Barista Coffee & Healthcare UI Design">
+                <div class="carousel-overlay">
+                  <span class="carousel-arrow-btn" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                      stroke-linecap="round" stroke-linejoin="round">
+                      <line x1="5" y1="12" x2="19" y2="12"></line>
+                      <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                  </span>
+                  <div>
+                    <div class="carousel-card-sub">UI/UX Design System</div>
+                    <div class="carousel-card-title">Product & Web Mockups</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Controls & Dots -->
+          <div class="carousel-controls">
+            <button type="button" class="carousel-nav-btn" id="carouselPrev" aria-label="Previous project">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="15 18 9 12 15 6"></polyline>
+              </svg>
+            </button>
+            <div class="carousel-dots" id="carouselDots">
+              <button type="button" class="carousel-dot is-active" data-index="0" aria-label="Slide 1"></button>
+              <button type="button" class="carousel-dot" data-index="1" aria-label="Slide 2"></button>
+              <button type="button" class="carousel-dot" data-index="2" aria-label="Slide 3"></button>
+              <button type="button" class="carousel-dot" data-index="3" aria-label="Slide 4"></button>
+            </div>
+            <button type="button" class="carousel-nav-btn" id="carouselNext" aria-label="Next project">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </button>
+          </div>
+
+          <!-- Active Project Details (Synced with Carousel) -->
+          <div class="active-project-panel" id="activeProjectPanel">
+            <div class="tag-row" id="activeProjectTags">
+              <span class="pill-tag">Flutter &amp; Provider</span>
+              <span class="pill-tag">Gemini AI (Voice &amp; OCR)</span>
+              <span class="pill-tag">Esri ArcGIS &amp; Geofencing</span>
+              <span class="pill-tag">Hive AES-256</span>
+            </div>
+            <h3 class="active-project-title" id="activeProjectTitle">
+              TripBuddies — Smart Group Travel &amp; Expense Companion
+            </h3>
+            <p class="active-project-desc" id="activeProjectDesc">
+              Offline-first travel expense and itinerary companion featuring hands-free Gemini AI Voice &amp; Receipt OCR
+              entry, itemized split-bill with proportional tax/service, native 150m geofence arrival alerts with dynamic
+              budget consumption velocity, greedy bipartite debt minimization, and AES-256 encrypted local storage.
+            </p>
+            <div class="active-project-actions" id="activeProjectActions">
+              <span class="status-notice-pill">Google Play Store: Under Review</span>
+              <a href="https://tinyurl.com/TripBuddiesDownload" target="_blank" rel="noopener noreferrer"
+                class="btn-pill-primary">
+                Download APK
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Flagship TripBuddies 4-Screen Highlights -->
+          <div class="flagship-strip" id="tripbuddies">
+            <div class="flagship-strip-header">
+              <div>
+                <h3>TripBuddies — Feature Highlights</h3>
+              </div>
+              <a href="https://tinyurl.com/TripBuddiesDownload" target="_blank" rel="noopener noreferrer"
+                class="status-notice-pill">
+                Try Android APK ↗
+              </a>
+            </div>
+            <div class="flagship-grid">
+              <div class="flagship-shot">
+                <img src="img/tripbuddies-quick-split.png" alt="Standalone Quick Split">
+                <strong>Quick Split</strong>
+                <span>Instant Hangout Splitter</span>
+              </div>
+              <div class="flagship-shot">
+                <img src="img/tripbuddies-receipt.png" alt="Struk Digital Estetis">
+                <strong>Struk Digital</strong>
+                <span>Gemini AI Powered Card</span>
+              </div>
+              <div class="flagship-shot">
+                <img src="img/tripbuddies-expense-log.png" alt="Itemized Split Log">
+                <strong>Itemized Split Log</strong>
+                <span>Auto Tax & Service</span>
+              </div>
+              <div class="flagship-shot">
+                <img src="img/tripbuddies-settlement.png" alt="Debt Simplification">
+                <strong>Debt Simplification</strong>
+                <span>Minimal Bank Transfers</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Commercial Production Applications -->
+          <h3 class="sub-heading" id="commercial-apps">Commercial Production Applications</h3>
+          <div class="commercial-grid">
+            <article class="project-card">
+              <h4>Pos Indonesia Driver App</h4>
+              <div class="chip-row">
+                <span class="chip-dark chip-primary">Flutter</span>
+                <span class="chip-dark">GetX</span>
+                <span class="chip-dark">HERE Maps</span>
+                <span class="chip-dark">OpenStreetMap</span>
+                <span class="chip-dark">Hive & SQLite</span>
+                <span class="chip-dark">WSO2</span>
+              </div>
+              <p>Production logistics routing and tracking application utilized in Pos Indonesia's driver delivery
+                operations.</p>
+              <ul>
+                <li>Integrated HERE Maps Routing API with truck routing constraints & live GPS tracking.</li>
+                <li>Developed offline caching using Hive for remote area driver operations.</li>
+                <li>Connected endpoints via WSO2 API Gateway with Sentry monitoring.</li>
+              </ul>
+            </article>
+
+            <article class="project-card">
+              <h4>Chup Healthcare Kiosk</h4>
+              <div class="chip-row">
+                <span class="chip-dark chip-primary">Kotlin</span>
+                <span class="chip-dark">Jetpack Compose</span>
+                <span class="chip-dark">MVVM</span>
+                <span class="chip-dark">Android Kiosk</span>
+                <span class="chip-dark">ESC/POS Printing</span>
+              </div>
+              <p>Patient registration and queue kiosk deployed in clinics to automate check-ins and reduce queue
+                overhead.</p>
+              <ul>
+                <li>Designed responsive UI using Jetpack Compose and native XML templates.</li>
+                <li>Integrated native ESC/POS thermal printers via USB/Bluetooth for queue ticket printing.</li>
+                <li>Ensured high reliability using Dagger Hilt dependency injection.</li>
+              </ul>
+            </article>
+
+            <article class="project-card">
+              <h4>Chup Staff Operations App</h4>
+              <div class="chip-row">
+                <span class="chip-dark chip-primary">Flutter</span>
+                <span class="chip-dark">Dart</span>
+                <span class="chip-dark">Android Tablet</span>
+                <span class="chip-dark">Firestore</span>
+                <span class="chip-dark">REST API</span>
+              </div>
+              <p>Clinic staff scheduling and queue monitoring application to manage medical operational workflows in
+                hospital wards.</p>
+              <ul>
+                <li>Implemented GetX state management for reactive queue updates.</li>
+                <li>Built real-time queue synchronization via Firebase Firestore.</li>
+                <li>Integrated localization support for multilingual clinic environments.</li>
+              </ul>
+            </article>
+
+            <article class="project-card">
+              <h4>Chup TV Queue Display App</h4>
+              <div class="chip-row">
+                <span class="chip-dark chip-primary">Kotlin</span>
+                <span class="chip-dark">Android TV OS</span>
+                <span class="chip-dark">ExoPlayer</span>
+                <span class="chip-dark">Text-To-Speech</span>
+                <span class="chip-dark">Firestore</span>
+              </div>
+              <p>Native Android TV application installed in hospital waiting rooms to stream media content and announce
+                patient queue calls.</p>
+              <ul>
+                <li>Configured real-time Firestore listeners for instant queue announcements.</li>
+                <li>Integrated ExoPlayer for high-definition streaming loops.</li>
+                <li>Implemented localized Android Text-To-Speech (TTS) announcement engine.</li>
+              </ul>
+            </article>
+          </div>
+
+          <!-- UI/UX Design & Prototyping Gallery (Temporarily Commented Out)
+          <h3 class="sub-heading">UI/UX Design & Prototyping</h3>
+          <div class="uiux-grid">
+            <div class="uiux-item">
+              <img src="img/portofolio-1.png" alt="Travel & Logistics UI Mockup">
+            </div>
+            <div class="uiux-item">
+              <img src="img/portofolio-2.png" alt="Barista Coffee Web UI">
+            </div>
+            <div class="uiux-item">
+              <img src="img/portofolio-3.png" alt="Healthcare Detail UI">
+            </div>
+            <div class="uiux-item">
+              <img src="img/portofolio-3(2).png" alt="Queue Manager UI">
+            </div>
+            <div class="uiux-item">
+              <img src="img/portofolio-5.png" alt="Finplan Landing Revamp UI">
+            </div>
+            <div class="uiux-item">
+              <img src="img/portofolio-51.png" alt="Finplan Detail UI">
+            </div>
+          </div>
+          -->
+        </div>
+      </section>
+    </div>
+
+    <!-- =====================================
+         TECHNICAL MATRIX (LIGHT)
+         ===================================== -->
+    <section class="skills-section" id="skills">
+      <div class="container">
+        <div class="section-header-center">
+          <h2 class="section-heading">Technical <span class="accent">Matrix</span></h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3>Languages &amp; Frameworks</h3>
+            <div class="skill-pills">
+              <span class="skill-pill is-core">Flutter</span>
+              <span class="skill-pill">Dart</span>
+              <span class="skill-pill is-core">Kotlin</span>
+              <span class="skill-pill">Android SDK</span>
+              <span class="skill-pill">Jetpack Compose</span>
+              <span class="skill-pill is-core">React Native</span>
+              <span class="skill-pill">Expo</span>
+              <span class="skill-pill">TypeScript</span>
+              <span class="skill-pill">REST API</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3>Architecture, State &amp; DB</h3>
+            <div class="skill-pills">
+              <span class="skill-pill">BLoC</span>
+              <span class="skill-pill">GetX</span>
+              <span class="skill-pill">Provider</span>
+              <span class="skill-pill">MVVM</span>
+              <span class="skill-pill">Clean Architecture</span>
+              <span class="skill-pill">Hive (AES-256)</span>
+              <span class="skill-pill">SQLite</span>
+              <span class="skill-pill">Firebase / Firestore</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3>Maps &amp; AI Engineering</h3>
+            <div class="skill-pills">
+              <span class="skill-pill">HERE Maps</span>
+              <span class="skill-pill">Mapbox</span>
+              <span class="skill-pill">OpenStreetMap</span>
+              <span class="skill-pill">Esri ArcGIS</span>
+              <span class="skill-pill">Geofencing &amp; Live GPS</span>
+              <span class="skill-pill">Gemini CLI / AI</span>
+              <span class="skill-pill">OpenCode / ChatGPT</span>
+              <span class="skill-pill">Prompt Engineering</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3>Testing, DevOps &amp; Hardware</h3>
+            <div class="skill-pills">
+              <span class="skill-pill">Unit &amp; Widget Testing</span>
+              <span class="skill-pill">Postman</span>
+              <span class="skill-pill">Git &amp; GitLab CI/CD</span>
+              <span class="skill-pill">SonarQube</span>
+              <span class="skill-pill">Sentry &amp; Faro</span>
+              <span class="skill-pill">WSO2 Gateway</span>
+              <span class="skill-pill">ESC/POS Thermal</span>
+              <span class="skill-pill">AI-Assisted Testing</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================
+         PROJECT DISCUSSION CTA (LIGHT)
+         ===================================== -->
+    <section class="cta-section" id="contact">
+      <div class="container">
+        <h2 class="cta-title">
+          Have an Awesome Project Idea?<br>
+          <span class="accent">Let's Discuss</span>
+        </h2>
+
+        <div class="cta-bar">
+          <span class="cta-email">work.khoirunnisa@gmail.com</span>
+          <button type="button" class="btn-copy" id="copyEmailBtn">Copy Email</button>
+          <a href="CV_KHOIRUNNISA.pdf" download class="btn-copy">Download CV</a>
+          <a href="mailto:work.khoirunnisa@gmail.com?Subject=Project%20Opportunity" class="btn-pill-primary">
+            Send Email
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =====================================
+       DARK ROUNDED FOOTER
+       ===================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="img/khoirunnisa-profile.jpg" alt="Khoirunnisa" class="footer-avatar">
+            <div>
+              <h4>Khoirunnisa</h4>
+              <span>Mobile Software Engineer</span>
+            </div>
+          </div>
+          <p style="margin: 0; max-width: 380px; font-size: 14.5px;">
+            Feel free to reach out if you have any questions or would like to collaborate on mobile applications.
+          </p>
+          <div class="social-row">
+            <a href="https://github.com/my-khoirunnisa" target="_blank" rel="noopener noreferrer" class="social-btn"
+              aria-label="GitHub">
+              <img src="img/github.png" alt="GitHub">
+            </a>
+            <a href="https://www.linkedin.com/in/my-khoirunnisa/" target="_blank" rel="noopener noreferrer"
+              class="social-btn" aria-label="LinkedIn">
+              <img src="img/linkedin.png" alt="LinkedIn">
+            </a>
+            <a href="mailto:work.khoirunnisa@gmail.com" class="social-btn" aria-label="Email">
+              <img src="img/email.png" alt="Email">
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h5>Navigation</h5>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#portofolio">Portfolio</a></li>
+            <li><a href="#skills">Skills</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Contact</h5>
+          <ul class="footer-links">
+            <li><a href="mailto:work.khoirunnisa@gmail.com">work.khoirunnisa@gmail.com</a></li>
+            <li><a href="https://github.com/my-khoirunnisa" target="_blank"
+                rel="noopener noreferrer">github.com/my-khoirunnisa</a></li>
+            <li><a href="https://www.linkedin.com/in/my-khoirunnisa/" target="_blank"
+                rel="noopener noreferrer">linkedin.com/in/my-khoirunnisa</a></li>
+            <li><a href="CV_KHOIRUNNISA.pdf" target="_blank" rel="noopener noreferrer">Download CV (PDF)</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Khoirunnisa · Mobile Software Engineer</span>
+        <span>Flutter · Kotlin · React Native</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      // 1. Mobile Navigation Toggle
+      const navToggle = document.getElementById('navToggle');
+      const navLinks = document.getElementById('navLinks');
+      const links = document.querySelectorAll('.nav-link');
+
+      navToggle.addEventListener('click', function () {
+        const isOpen = navLinks.classList.toggle('is-open');
+        navToggle.setAttribute('aria-expanded', String(isOpen));
+      });
+
+      links.forEach(function (link) {
+        link.addEventListener('click', function () {
+          links.forEach(function (l) { l.classList.remove('active'); });
+          link.classList.add('active');
+          navLinks.classList.remove('is-open');
+          navToggle.setAttribute('aria-expanded', 'false');
         });
-    </script>
+      });
+
+      // 2. Scroll Spy
+      const sections = document.querySelectorAll('section[id]');
+      const observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) return;
+          const id = entry.target.getAttribute('id');
+          links.forEach(function (link) {
+            link.classList.toggle('active', link.getAttribute('href') === '#' + id);
+          });
+        });
+      }, { rootMargin: '-25% 0px -55% 0px', threshold: 0 });
+
+      sections.forEach(function (section) { observer.observe(section); });
+
+      // 3. Portfolio Interactive Carousel
+      const projects = [
+        {
+          title: 'TripBuddies — Smart Group Travel & Expense Companion',
+          desc: 'Offline-first travel expense and itinerary companion featuring hands-free Gemini AI Voice & Receipt OCR entry, itemized split-bill with proportional tax/service, native 150m geofence arrival alerts with dynamic budget consumption velocity, greedy bipartite debt minimization, and AES-256 encrypted local storage.',
+          tags: ['Flutter & Provider', 'Gemini AI (Voice & OCR)', 'Esri ArcGIS & Geofencing', 'Hive AES-256'],
+          notice: 'Google Play Store: Under Review',
+          ctaLabel: 'Download APK',
+          ctaHref: 'https://tinyurl.com/TripBuddiesDownload'
+        },
+        {
+          title: 'POS Resto — Offline-First Tablet Point of Sale',
+          desc: 'Open-source Point of Sale application designed for tablet screen formats, featuring product cart workflows, daily/weekly/monthly reporting, local SQLite storage, Laravel Sanctum backend sync, and Bluetooth thermal printer support.',
+          tags: ['Flutter', 'BLoC', 'SQLite', 'Laravel Sanctum', 'Thermal Printer'],
+          notice: 'Open Source Repository',
+          ctaLabel: 'View Source Code',
+          ctaHref: 'https://github.com/my-khoirunnisa/flutter-pos-tab'
+        },
+        {
+          title: 'Travel & Logistics UI/UX Concepts',
+          desc: 'High-fidelity web and mobile interface explorations designed in Figma and translated into pixel-accurate Flutter and Kotlin components.',
+          tags: ['Figma', 'UI/UX Design', 'Prototyping', 'Design Systems'],
+          notice: '',
+          ctaLabel: 'Explore All Apps',
+          ctaHref: '#commercial-apps'
+        },
+        {
+          title: 'Product & Healthcare Interface Mockups',
+          desc: 'End-to-end visual systems and wireframes covering clinic queue managers, F&B storefronts, and personal finance dashboards.',
+          tags: ['Figma', 'Whimsical', 'Responsive Web', 'Mobile UI'],
+          notice: '',
+          ctaLabel: 'Explore All Apps',
+          ctaHref: '#commercial-apps'
+        }
+      ];
+
+      const track = document.getElementById('carouselTrack');
+      const cards = document.querySelectorAll('.carousel-card');
+      const dots = document.querySelectorAll('.carousel-dot');
+      const prevBtn = document.getElementById('carouselPrev');
+      const nextBtn = document.getElementById('carouselNext');
+      const tagsEl = document.getElementById('activeProjectTags');
+      const titleEl = document.getElementById('activeProjectTitle');
+      const descEl = document.getElementById('activeProjectDesc');
+      const actionsEl = document.getElementById('activeProjectActions');
+
+      let currentIndex = 0;
+
+      function renderCarousel(index) {
+        currentIndex = (index + projects.length) % projects.length;
+        const isMobile = window.innerWidth <= 768;
+        const maxOffset = isMobile ? projects.length - 1 : projects.length - 2;
+        const slideOffset = Math.min(currentIndex, maxOffset);
+        const cardWidth = cards[0].offsetWidth + 20;
+
+        track.style.transform = 'translateX(-' + (slideOffset * cardWidth) + 'px)';
+
+        cards.forEach(function (card, i) {
+          card.classList.toggle('is-active', i === currentIndex);
+        });
+        dots.forEach(function (dot, i) {
+          dot.classList.toggle('is-active', i === currentIndex);
+        });
+
+        const item = projects[currentIndex];
+        tagsEl.innerHTML = item.tags.map(function (t) {
+          return '<span class="pill-tag">' + t + '</span>';
+        }).join('');
+        titleEl.textContent = item.title;
+        descEl.textContent = item.desc;
+
+        const isExternal = item.ctaHref.startsWith('http');
+        const noticeHtml = item.notice
+          ? '<span class="status-notice-pill">' + item.notice + '</span>'
+          : '';
+        actionsEl.innerHTML = noticeHtml +
+          '<a href="' + item.ctaHref + '"' +
+          (isExternal ? ' target="_blank" rel="noopener noreferrer"' : '') +
+          ' class="btn-pill-primary">' + item.ctaLabel + ' ↗</a>';
+      }
+
+      cards.forEach(function (card, i) {
+        card.addEventListener('click', function () { renderCarousel(i); });
+      });
+      dots.forEach(function (dot, i) {
+        dot.addEventListener('click', function () { renderCarousel(i); });
+      });
+      prevBtn.addEventListener('click', function () { renderCarousel(currentIndex - 1); });
+      nextBtn.addEventListener('click', function () { renderCarousel(currentIndex + 1); });
+      window.addEventListener('resize', function () { renderCarousel(currentIndex); });
+
+      // 4. Copy Email Helper
+      const copyBtn = document.getElementById('copyEmailBtn');
+      copyBtn.addEventListener('click', function () {
+        if (!navigator.clipboard) return;
+        navigator.clipboard.writeText('work.khoirunnisa@gmail.com').then(function () {
+          copyBtn.textContent = 'Copied!';
+          setTimeout(function () { copyBtn.textContent = 'Copy Email'; }, 1800);
+        });
+      });
+    })();
+  </script>
 </body>
 
 </html>
